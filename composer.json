@@ -1,0 +1,9 @@
+{
+    "name": "peter-gribanov/activity",
+    "description": "Activity tracking application (sandbox validation)",
+    "scripts": {
+        "cs:check": "echo cs:check",
+        "stan": "echo stan",
+        "test": "echo test"
+    }
+}
